@@ -5,9 +5,9 @@ package com.mycompany.gestionempleados;
  */
 public class Empleado {
     // 1. Definición de atributos (variables de instancia)
-    private String nombre;
-    private int id;
-    private double salarioMensual;
+    protected String nombre;
+    protected int id;
+    protected double salarioMensual;
 
     // 2. Constructor: Inicializa los atributos al instanciar el objeto
     public Empleado(String nombre, int id, double salarioMensual) {
